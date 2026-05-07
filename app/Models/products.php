@@ -3,8 +3,9 @@
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
+use App\Models\Order;
 
-class products extends Model
+class Products extends Model
 {
     protected $fillable = [
         'nama_produk',
@@ -14,7 +15,6 @@ class products extends Model
 
     public function orders()
     {
-        return
-    $this->hasMany(Order::class);
+        return $this->hasMany(Order::class);
     }
 }
